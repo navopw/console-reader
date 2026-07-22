@@ -1,4 +1,4 @@
-# ConsoleReader
+# console-reader
 
 ## Maven
 
